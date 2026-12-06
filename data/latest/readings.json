@@ -1,7 +1,7 @@
 {
  "schema": "xaudaily.readings/v1",
- "generated_at": "2026-12-06 06:31 JST",
- "data_asof": "2026-12-06 06:30",
+ "generated_at": "2026-12-06 22:43 JST",
+ "data_asof": "2026-12-06 22:43",
  "units": {
   "gold": "USD/oz（COMEX GC 连续；live 为其后的实时 tick）",
   "au": "CNY/g（上期所/SGE Au99.99 连续）",
@@ -36,7 +36,7 @@
    "label": "COMEX GC 连续",
    "unit": "美元/盎司",
    "source": "AKShare·新浪全球期货外盘（复用 GodInformation 采集链路）",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-05",
    "rows": [
     {
      "d": "2026-06-22",
@@ -1949,7 +1949,6 @@
    "asOf": "2026-12-04",
    "brent": {
     "dates": [
-     "2026-06-05",
      "2026-06-08",
      "2026-06-09",
      "2026-06-10",
@@ -2078,7 +2077,6 @@
      "2026-12-04"
     ],
     "vals": [
-     93.09,
      94.25,
      91.45,
      93.1,
@@ -2208,11 +2206,10 @@
     ],
     "last": 91.63,
     "chg30": -19.0,
-    "chg90": -1.6
+    "chg90": -2.8
    },
    "wti": {
     "dates": [
-     "2026-06-05",
      "2026-06-08",
      "2026-06-09",
      "2026-06-10",
@@ -2341,7 +2338,6 @@
      "2026-12-04"
     ],
     "vals": [
-     90.54,
      91.3,
      88.2,
      90.03,
@@ -2471,7 +2467,7 @@
     ],
     "last": 83.15,
     "chg30": -16.4,
-    "chg90": -8.2
+    "chg90": -8.9
    },
    "stale": false,
    "spread": 8.48
@@ -2521,16 +2517,16 @@
    },
    "polymarket": {
     "source": "Polymarket（Gamma API，经本机代理）",
-    "asOf": "2026-12-06 06:31",
+    "asOf": "2026-12-06 22:41",
     "url": "https://polymarket.com/zh/event/fed-decision-in-december-20260729232808632",
     "slug": "fed-decision-in-december-20260729232808632",
     "meeting": "Fed Decision in December?",
     "meetingDate": "2026-12-10",
     "closed": false,
     "cut50": 0.0015,
-    "cut25": 0.005,
-    "hold": 0.017,
-    "hike25": 0.9655,
+    "cut25": 0.0025,
+    "hold": 0.0155,
+    "hike25": 0.9705,
     "hike50": 0.0115
    },
    "adp": {
@@ -3210,9 +3206,9 @@
       "name": "捷克",
       "nameEn": "Czechia",
       "base": 12.0,
-      "last": 90.0,
-      "net": 78.0,
-      "asOf": "2026-10"
+      "last": 91.6,
+      "net": 79.7,
+      "asOf": "2026-11"
      },
      {
       "code": "JOR",
@@ -3292,10 +3288,10 @@
      "gold.px": {
       "asOf": "2026-12-04",
       "value": 3783.300048828125,
-      "from": "2006-12-05",
-      "n": 5032,
+      "from": "2006-12-06",
+      "n": 5031,
       "pctile": 94.3,
-      "mean": 1669.22,
+      "mean": 1669.424,
       "min": 604.9000244140625,
       "max": 5318.39990234375,
       "gapFromHigh": -1535.1,
@@ -3308,10 +3304,10 @@
      "silver.px": {
       "asOf": "2026-12-04",
       "value": 45.68299865722656,
-      "from": "2006-12-05",
-      "n": 5031,
+      "from": "2006-12-06",
+      "n": 5030,
       "pctile": 94.1,
-      "mean": 23.903,
+      "mean": 23.905,
       "min": 8.789999961853027,
       "max": 115.08000183105469,
       "gapFromHigh": -69.397,
@@ -3324,10 +3320,10 @@
      "dxy.px": {
       "asOf": "2026-12-04",
       "value": 104.9000015258789,
-      "from": "2006-12-05",
-      "n": 5033,
+      "from": "2006-12-06",
+      "n": 5032,
       "pctile": 94.1,
-      "mean": 91.034,
+      "mean": 91.035,
       "min": 71.33000183105469,
       "max": 114.11000061035156,
       "gapFromHigh": -9.21,
@@ -3368,7 +3364,7 @@
       "min": 32.0,
       "max": 125.9,
       "mean": 71.1,
-      "n": 5031
+      "n": 5030
      }
     },
     "realRate": {
@@ -4182,8 +4178,8 @@
      "score": 71,
      "dir": "利多",
      "dirEn": "bullish",
-     "reason": "布伦特 30 日 -19.0%（90 日 -1.6%）至 $91.63：短期方向主导——油价→CPI→利率压力",
-     "reasonEn": "Brent -19.0% over 30d (-1.6% over 90d) to $91.63: the 30d direction dominates — oil→CPI→rates pressure",
+     "reason": "布伦特 30 日 -19.0%（90 日 -2.8%）至 $91.63：短期方向主导——油价→CPI→利率压力",
+     "reasonEn": "Brent -19.0% over 30d (-2.8% over 90d) to $91.63: the 30d direction dominates — oil→CPI→rates pressure",
      "win": "30日",
      "winEn": "30d"
     },
@@ -4204,8 +4200,8 @@
      "score": -43,
      "dir": "利空",
      "dirEn": "bearish",
-     "reason": "Polymarket 加息概率 97.7%：紧缩定价利空",
-     "reasonEn": "Polymarket hike odds 97.7%: hawkish pricing is bearish",
+     "reason": "Polymarket 加息概率 98.2%：紧缩定价利空",
+     "reasonEn": "Polymarket hike odds 98.2%: hawkish pricing is bearish",
      "win": "12 月FOMC",
      "winEn": "December FOMC"
     },
@@ -4314,16 +4310,16 @@
      "titleEn": "FOMC rate decision",
      "est": "基准利率维持 4.00%",
      "estEn": "hold at 4.00%",
-     "prob": "加息 97.7% · 不变 1.7% · 降息 0.7%（Polymarket 市场定价 · 2026-12-10 决议）",
-     "probEn": "hike 97.7% · hold 1.7% · cut 0.7% (Polymarket market pricing · 2026-12-10 meeting)",
+     "prob": "加息 98.2% · 不变 1.6% · 降息 0.4%（Polymarket 市场定价 · 2026-12-10 决议）",
+     "probEn": "hike 98.2% · hold 1.6% · cut 0.4% (Polymarket market pricing · 2026-12-10 meeting)",
      "reasons": [
-      "Polymarket 市场定价 · 2026-12-10 决议：加息 97.7% / 不变 1.7% / 降息 0.7%",
+      "Polymarket 市场定价 · 2026-12-10 决议：加息 98.2% / 不变 1.6% / 降息 0.4%",
       "核心 PCE 近 3 月回升 +0.26pp 至 3.26%，通胀约束支持紧缩",
       "但就业走弱（11 月 -0.6 万，11 月初值 -0.6 万）与 2026-Q3 GDP 4.3% 使紧缩代价高",
       "选举政治使紧缩的政治成本偏高 → AI 较市场更倾向按兵不动"
      ],
      "reasonsEn": [
-      "Polymarket market pricing · 2026-12-10 meeting: hike 97.7% / hold 1.7% / cut 0.7%",
+      "Polymarket market pricing · 2026-12-10 meeting: hike 98.2% / hold 1.6% / cut 0.4%",
       "Core PCE up +0.26pp over 3m to 3.26%: inflation constraint favors tightening",
       "But weak jobs (November -6k; November initial -6k) and 2026-Q3 GDP 4.3% make tightening costly",
       "Election politics raise the political cost of tightening → AI leans hold vs the market"
@@ -6696,7 +6692,7 @@
      ],
      [
       "2026-12-06",
-      0.005
+      0.0025
      ]
     ],
     "polymarket.cut50": [
@@ -7243,16 +7239,16 @@
    },
    "market_pricing": {
     "source": "Polymarket（Gamma API，经本机代理）",
-    "asOf": "2026-12-06 06:31",
+    "asOf": "2026-12-06 22:41",
     "url": "https://polymarket.com/zh/event/fed-decision-in-december-20260729232808632",
     "slug": "fed-decision-in-december-20260729232808632",
     "meeting": "Fed Decision in December?",
     "meetingDate": "2026-12-10",
     "closed": false,
     "cut50": 0.0015,
-    "cut25": 0.005,
-    "hold": 0.017,
-    "hike25": 0.9655,
+    "cut25": 0.0025,
+    "hold": 0.0155,
+    "hike25": 0.9705,
     "hike50": 0.0115
    }
   }
