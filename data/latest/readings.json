@@ -1,7 +1,7 @@
 {
  "schema": "xaudaily.readings/v1",
- "generated_at": "2026-12-18 22:42 JST",
- "data_asof": "2026-12-18 22:40",
+ "generated_at": "2026-12-19 06:31 JST",
+ "data_asof": "2026-12-19 06:30",
  "units": {
   "gold": "USD/oz（COMEX GC 连续；live 为其后的实时 tick）",
   "au": "CNY/g（上期所/SGE Au99.99 连续）",
@@ -24,7 +24,7 @@
  },
  "site": {
   "home": "https://xaudaily.com/",
-  "daily_archive": "https://xaudaily.com/d/2026-12-18.html",
+  "daily_archive": "https://xaudaily.com/d/2026-12-19.html",
   "archive_index": "https://xaudaily.com/d/",
   "brief_md": "https://xaudaily.com/brief.md",
   "llms_txt": "https://xaudaily.com/llms.txt",
@@ -875,29 +875,28 @@
      "d": "2026-12-18",
      "o": 3717.5,
      "h": 3731.8,
-     "l": 3661.0,
-     "c": 3668.0
+     "l": 3644.2,
+     "c": 3668.6
     }
    ],
    "stale": false,
    "live": {
-    "last": 3657.9,
-    "chg": -59.6,
-    "chg_pct": -1.6,
-    "date": "2026-12-18",
-    "time": "21:40:05",
+    "last": 3666.89,
+    "chg": -50.61,
+    "chg_pct": -1.36,
+    "date": "2026-12-19",
+    "time": "05:29:55",
     "source": "Sina Finance · COMEX GC live tick"
    }
   },
   "au": {
    "label": "沪金 Au99.99 连续",
    "unit": "元/克",
-   "source": "新浪财经·沪金 Au99.99 连续",
-   "asOf": "2026-12-18",
-   "last": 794.08,
-   "chg1d": -0.43,
+   "source": "新浪财经·沪金 Au99.99 连续（含实时）",
+   "asOf": "2026-12-19",
+   "last": 792.32,
+   "chg1d": -0.65,
    "spark": [
-    882.76,
     885.12,
     873.3,
     852.5,
@@ -926,16 +925,18 @@
     798.66,
     796.96,
     797.5,
-    794.08
+    794.08,
+    792.32
    ],
    "live": {
-    "last": 788.0,
-    "chg": -9.54,
-    "chg_pct": -1.2,
-    "date": "2026-12-18",
-    "time": "21:40:06",
+    "last": 792.32,
+    "chg": -5.22,
+    "chg_pct": -0.65,
+    "date": "2026-12-19",
+    "time": "02:30:00",
     "source": "Sina Finance · SGE Au99.99 live tick"
    },
+   "session": "夜盘收盘",
    "stale": false
   },
   "cpi": {
@@ -1120,9 +1121,8 @@
   },
   "dxy": {
    "source": "GodInformation data/dxy.csv（新浪积累）",
-   "asOf": "2026-12-18",
+   "asOf": "2026-12-19",
    "dates": [
-    "2026-08-18",
     "2026-08-19",
     "2026-08-20",
     "2026-08-21",
@@ -1211,10 +1211,10 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "vals": [
-    99.65,
     98.79,
     98.87,
     98.85,
@@ -1303,7 +1303,8 @@
     105.92,
     105.738,
     106.584,
-    106.053
+    106.053,
+    106.448
    ]
   },
   "gdp": {
@@ -2205,11 +2206,11 @@
      83.17,
      86.18,
      89.66,
-     87.58
+     88.13
     ],
-    "last": 87.58,
-    "chg30": -10.9,
-    "chg90": 9.7
+    "last": 88.13,
+    "chg30": -10.3,
+    "chg90": 10.4
    },
    "wti": {
     "dates": [
@@ -2470,18 +2471,18 @@
      76.08,
      78.34,
      81.51,
-     80.52
+     80.97
     ],
-    "last": 80.52,
-    "chg30": -11.0,
-    "chg90": 5.1
+    "last": 80.97,
+    "chg30": -10.6,
+    "chg90": 5.7
    },
    "stale": false,
-   "spread": 7.06
+   "spread": 7.16
   },
   "extra": {
    "vix": {
-    "value": 20.8,
+    "value": 17.4,
     "date": "2026-12-18",
     "source": "Yahoo ^VIX（经本机代理，与利率/油价同源）"
    },
@@ -2524,54 +2525,26 @@
    },
    "polymarket": {
     "source": "Polymarket（Gamma API，经本机代理）",
-    "asOf": "2026-12-18 22:42",
+    "asOf": "2026-12-19 06:30",
     "url": "https://polymarket.com/zh/event/fed-decision-in-january-20260729233815502",
     "slug": "fed-decision-in-january-20260729233815502",
     "meeting": "Fed Decision in January?",
     "meetingDate": "2027-01-28",
     "closed": false,
     "cut50": 0.0065,
-    "cut25": 0.0045,
-    "hold": 0.165,
+    "cut25": 0.0035,
+    "hold": 0.155,
     "hike25": 0.815,
-    "hike50": 0.0105
+    "hike50": 0.0115
    },
    "adp": {
-    "source": "Investing.com（ADP 官方报告，经本机代理）",
+    "source": "TradingEconomics（ADP 就业变动）",
     "asOf": "2026-12-02",
     "months": [
-     "2025-08",
-     "2025-09",
-     "2025-10",
-     "2025-11",
-     "2025-12",
-     "2026-01",
-     "2026-02",
-     "2026-03",
-     "2026-04",
-     "2026-05",
-     "2026-06",
-     "2026-07",
-     "2026-08",
-     "2026-09",
      "2026-10",
      "2026-11"
     ],
     "vals": [
-     5.4,
-     -3.2,
-     4.2,
-     -3.2,
-     4.1,
-     2.2,
-     6.3,
-     6.2,
-     10.9,
-     12.2,
-     9.8,
-     4.4,
-     3.8,
-     9.0,
      8.6,
      7.6
     ],
@@ -2593,14 +2566,12 @@
    },
    "michigan": {
     "source": "TradingEconomics（密歇根大学消费者信心）",
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-18",
     "months": [
-     "2026-11",
      "2026-12"
     ],
     "vals": [
-     51.5,
-     55.7
+     56.4
     ],
     "unit": "点"
    },
@@ -2869,12 +2840,12 @@
      25.4,
      23.8,
      20.4,
-     20.8
+     17.4
     ]
    },
    "cbGold": {
     "source": "Wikipedia·Gold reserve（转引 World Gold Council/IMF IFS）",
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-19",
     "trackerFrom": "2026-01",
     "rows": [
      {
@@ -2971,7 +2942,7 @@
    },
    "cbFlow": {
     "source": "IMF IRFCL·官方 SDMX API（官方储备黄金持仓 FTO 口径）",
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-19",
     "firstMonth": "2023-01",
     "lastMonth": "2026-10",
     "months": [
@@ -3243,7 +3214,7 @@
    },
    "nfpTracker": {
     "source": "自建存档 nfp_tracker.json + 东方财富",
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-19",
     "detail": [
      {
       "month": "2026-06",
@@ -3294,62 +3265,62 @@
     "series": {
      "gold.px": {
       "asOf": "2026-12-18",
-      "value": 3662.39990234375,
+      "value": 3668.5,
       "from": "2006-12-18",
       "n": 5033,
       "pctile": 93.7,
-      "mean": 1675.183,
+      "mean": 1675.184,
       "min": 604.9000244140625,
       "max": 5318.39990234375,
-      "gapFromHigh": -1656.0,
-      "ddFromHighPct": -31.14,
-      "ret1yPct": -16.1,
-      "ret3yPct": 78.5,
-      "ret5yPct": 102.9,
-      "ret10yPct": 222.6
+      "gapFromHigh": -1649.9,
+      "ddFromHighPct": -31.02,
+      "ret1yPct": -15.9,
+      "ret3yPct": 78.8,
+      "ret5yPct": 103.3,
+      "ret10yPct": 223.1
      },
      "silver.px": {
       "asOf": "2026-12-18",
-      "value": 42.54999923706055,
+      "value": 42.92499923706055,
       "from": "2006-12-18",
       "n": 5032,
-      "pctile": 93.6,
+      "pctile": 93.7,
       "mean": 23.96,
       "min": 8.789999961853027,
       "max": 115.08000183105469,
-      "gapFromHigh": -72.53,
-      "ddFromHighPct": -63.03,
-      "ret1yPct": -34.1,
-      "ret3yPct": 77.0,
-      "ret5yPct": 89.1,
-      "ret10yPct": 163.4
+      "gapFromHigh": -72.155,
+      "ddFromHighPct": -62.7,
+      "ret1yPct": -33.5,
+      "ret3yPct": 78.6,
+      "ret5yPct": 90.7,
+      "ret10yPct": 165.7
      },
      "dxy.px": {
       "asOf": "2026-12-18",
-      "value": 106.18199920654297,
+      "value": 106.4260025024414,
       "from": "2006-12-18",
       "n": 5034,
-      "pctile": 96.3,
+      "pctile": 96.7,
       "mean": 91.077,
       "min": 71.33000183105469,
       "max": 114.11000061035156,
-      "gapFromHigh": -7.928,
-      "ddFromHighPct": -6.95,
-      "ret1yPct": 7.9,
-      "ret3yPct": 3.9,
-      "ret5yPct": 10.0,
-      "ret10yPct": 3.1
+      "gapFromHigh": -7.684,
+      "ddFromHighPct": -6.73,
+      "ret1yPct": 8.1,
+      "ret3yPct": 4.2,
+      "ret5yPct": 10.2,
+      "ret10yPct": 3.4
      },
      "rate.real10": {
-      "asOf": "2026-12-16",
-      "value": 2.81,
+      "asOf": "2026-12-17",
+      "value": 2.86,
       "from": "2003-01-02",
-      "n": 5993,
-      "pctile": 99.2,
-      "mean": 1.027,
+      "n": 5994,
+      "pctile": 99.3,
+      "mean": 1.028,
       "min": -1.19,
       "max": 3.15,
-      "gapFromHigh": -0.34
+      "gapFromHigh": -0.29
      },
      "rate.breakeven10": {
       "asOf": "2026-12-17",
@@ -3366,8 +3337,8 @@
     "ratio": {
      "goldSilver": {
       "asOf": "2026-12-18",
-      "value": 86.1,
-      "pctile": 86.1,
+      "value": 85.5,
+      "pctile": 84.0,
       "min": 32.0,
       "max": 125.9,
       "mean": 71.2,
@@ -3375,20 +3346,19 @@
      }
     },
     "realRate": {
-     "market": 2.81,
-     "marketAsOf": "2026-12-16",
+     "market": 2.86,
+     "marketAsOf": "2026-12-17",
      "proxy": 1.28,
      "proxyNote": "本站代理口径 = 10Y 名义收益率 − CPI 同比；与市场口径（TIPS）的差 = 通胀预期与流动性溢价的合成",
      "proxyNoteEn": "Site proxy = 10Y nominal yield − CPI y/y; the gap versus the market rate (TIPS) is a mix of inflation expectations and liquidity premium",
-     "gap": 1.53
+     "gap": 1.58
     }
    },
    "crossAsset": {
     "spx": {
      "source": "Yahoo Finance ^GSPC（经本机代理）",
-     "asOf": "2026-12-17",
+     "asOf": "2026-12-18",
      "dates": [
-      "2026-06-18",
       "2026-06-22",
       "2026-06-23",
       "2026-06-24",
@@ -3514,10 +3484,10 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
      ],
      "vals": [
-      7500.58,
       7472.79,
       7365.46,
       7358.22,
@@ -3643,16 +3613,16 @@
       6984.58,
       6893.46,
       6974.08,
-      7196.6
+      7196.6,
+      7301.33
      ],
-     "last": 7196.6,
-     "chg20": -1.73
+     "last": 7301.33,
+     "chg20": 1.75
     },
     "tlt": {
      "source": "Yahoo Finance TLT（经本机代理）",
-     "asOf": "2026-12-17",
+     "asOf": "2026-12-18",
      "dates": [
-      "2026-06-18",
       "2026-06-22",
       "2026-06-23",
       "2026-06-24",
@@ -3778,10 +3748,10 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
      ],
      "vals": [
-      86.75,
       86.09,
       86.2,
       87.38,
@@ -3907,16 +3877,16 @@
       82.34,
       82.33,
       81.64,
-      80.58
+      80.58,
+      80.34
      ],
-     "last": 80.58,
-     "chg20": 0.45
+     "last": 80.34,
+     "chg20": -0.01
     },
     "gld": {
      "source": "Yahoo Finance GLD（经本机代理）",
-     "asOf": "2026-12-17",
+     "asOf": "2026-12-18",
      "dates": [
-      "2026-06-18",
       "2026-06-22",
       "2026-06-23",
       "2026-06-24",
@@ -4042,10 +4012,10 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
      ],
      "vals": [
-      387.12,
       384.59,
       377.32,
       365.92,
@@ -4171,35 +4141,36 @@
       335.36,
       339.13,
       335.09,
-      339.19
+      339.19,
+      333.99
      ],
-     "last": 339.19,
-     "chg20": -0.59
+     "last": 333.99,
+     "chg20": -0.36
     },
-    "asOf": "2026-12-17"
+    "asOf": "2026-12-18"
    },
    "drivers": [
     {
-     "name": "避险情绪",
-     "nameEn": "Risk sentiment (VIX)",
-     "score": -45,
+     "name": "美元指数",
+     "nameEn": "US Dollar Index (DXY)",
+     "score": -53,
      "dir": "利空",
      "dirEn": "bearish",
-     "reason": "VIX 20 日 -42.1% 至 20.8：避险情绪降温，风险偏好回升 → 利空",
-     "reasonEn": "VIX -42.1% over 20d to 20.8: risk-on returning — safe-haven demand fades (bearish)",
+     "reason": "DXY 20 日 +2.52% 至 106.448：美元走强利空黄金",
+     "reasonEn": "DXY +2.52% over 20d to 106.448: stronger dollar weighs on gold",
      "win": "20日",
      "winEn": "20d"
     },
     {
-     "name": "油价传导",
-     "nameEn": "Oil→CPI transmission",
-     "score": 41,
-     "dir": "利多",
-     "dirEn": "bullish",
-     "reason": "布伦特 30 日 -10.9%（90 日 +9.7%）至 $87.58：短期方向主导——油价→CPI→利率压力",
-     "reasonEn": "Brent -10.9% over 30d (+9.7% over 90d) to $87.58: the 30d direction dominates — oil→CPI→rates pressure",
-     "win": "30日",
-     "winEn": "30d"
+     "name": "避险情绪",
+     "nameEn": "Risk sentiment (VIX)",
+     "score": -47,
+     "dir": "利空",
+     "dirEn": "bearish",
+     "reason": "VIX 20 日 -51.5% 至 17.4：避险情绪降温，风险偏好回升 → 利空",
+     "reasonEn": "VIX -51.5% over 20d to 17.4: risk-on returning — safe-haven demand fades (bearish)",
+     "win": "20日",
+     "winEn": "20d"
     },
     {
      "name": "政策定价",
@@ -4207,21 +4178,21 @@
      "score": -39,
      "dir": "利空",
      "dirEn": "bearish",
-     "reason": "Polymarket 加息概率 82.5%：紧缩定价利空",
-     "reasonEn": "Polymarket hike odds 82.5%: hawkish pricing is bearish",
+     "reason": "Polymarket 加息概率 82.6%：紧缩定价利空",
+     "reasonEn": "Polymarket hike odds 82.6%: hawkish pricing is bearish",
      "win": "1 月FOMC",
      "winEn": "January FOMC"
     },
     {
-     "name": "美元指数",
-     "nameEn": "US Dollar Index (DXY)",
-     "score": -31,
-     "dir": "利空",
-     "dirEn": "bearish",
-     "reason": "DXY 20 日 +1.65% 至 106.053：美元走强利空黄金",
-     "reasonEn": "DXY +1.65% over 20d to 106.053: stronger dollar weighs on gold",
-     "win": "20日",
-     "winEn": "20d"
+     "name": "油价传导",
+     "nameEn": "Oil→CPI transmission",
+     "score": 39,
+     "dir": "利多",
+     "dirEn": "bullish",
+     "reason": "布伦特 30 日 -10.3%（90 日 +10.4%）至 $88.13：短期方向主导——油价→CPI→利率压力",
+     "reasonEn": "Brent -10.3% over 30d (+10.4% over 90d) to $88.13: the 30d direction dominates — oil→CPI→rates pressure",
+     "win": "30日",
+     "winEn": "30d"
     },
     {
      "name": "通胀方向",
@@ -4240,8 +4211,8 @@
      "score": -20,
      "dir": "利空",
      "dirEn": "bearish",
-     "reason": "VIX 20 日 -42.1%、金价 +3.7%：风险偏好回升（利空避险需求）",
-     "reasonEn": "VIX -42.1%, gold +3.7%: risk appetite recovering (bearish for haven demand)",
+     "reason": "VIX 20 日 -51.5%、金价 +3.7%：风险偏好回升（利空避险需求）",
+     "reasonEn": "VIX -51.5%, gold +3.7%: risk appetite recovering (bearish for haven demand)",
      "win": "20日",
      "winEn": "20d"
     },
@@ -4302,11 +4273,11 @@
      "prob": "上修 30% · 维持 50% · 下修 20%",
      "probEn": "upward 30% · unchanged 50% · downward 20%",
      "reasons": [
-      "初值口径下实际活动走弱信号（密歇根 55.7、ADP 偏弱）偏向微幅下修",
+      "初值口径下实际活动走弱信号（密歇根 56.4、ADP 偏弱）偏向微幅下修",
       "核心 PCE 若继续回升（3.26%→?），12 月决议方向由它决定"
      ],
      "reasonsEn": [
-      "Weak real-activity signals vs initial print (U-Mich 55.7, soft ADP) tilt slightly downward",
+      "Weak real-activity signals vs initial print (U-Mich 56.4, soft ADP) tilt slightly downward",
       "If core PCE keeps rising (3.26%→?), it decides the December meeting"
      ],
      "kind": "gdp"
@@ -4339,21 +4310,21 @@
      "dateEn": "2027-01-13 (est.)",
      "title": "12 月 CPI 发布",
      "titleEn": "December CPI release",
-     "est": "3.87%（区间 3.7–4.1%）",
-     "estEn": "3.87% (range 3.7–4.1%)",
-     "prob": "≤3.7%：17% · 3.7–4.1%：73% · ≥4.1%：10%",
-     "probEn": "≤3.7%: 17% · 3.7–4.1%: 73% · ≥4.1%: 10%",
+     "est": "3.91%（区间 3.7–4.1%）",
+     "estEn": "3.91% (range 3.7–4.1%)",
+     "prob": "≤3.7%：12% · 3.7–4.1%：73% · ≥4.1%：15%",
+     "probEn": "≤3.7%: 12% · 3.7–4.1%: 73% · ≥4.1%: 15%",
      "reasons": [
-      "布伦特近 30 日 -10.9% / 90 日 +9.7%：能源分项（权重≈6.5%）贡献约 +0.09pp",
+      "布伦特近 30 日 -10.3% / 90 日 +10.4%：能源分项（权重≈6.5%）贡献约 +0.14pp",
       "近两月 CPI 动能 +0.15pp/月（3.4→3.7→3.7），回落延续但减速，衰减系数 0.6",
       "核心 PCE 3.26% 仍高于 2%：租金/服务粘性支撑核心分项",
-      "ADP 仅 +7.6 万、密歇根信心 55.7：需求走弱压制服务通胀"
+      "ADP 仅 +7.6 万、密歇根信心 56.4：需求走弱压制服务通胀"
      ],
      "reasonsEn": [
-      "Brent -10.9% (30d) / +9.7% (90d): energy component (weight ≈6.5%) contributes ≈+0.09pp",
+      "Brent -10.3% (30d) / +10.4% (90d): energy component (weight ≈6.5%) contributes ≈+0.14pp",
       "CPI momentum +0.15pp/m over 2m (3.4→3.7→3.7): disinflation continues but decelerates (decay 0.6)",
       "Core PCE 3.26% still above 2%: rent/services stickiness supports the core",
-      "ADP just +76k and U-Mich confidence 55.7: weak demand caps services inflation"
+      "ADP just +76k and U-Mich confidence 56.4: weak demand caps services inflation"
      ],
      "kind": "cpi"
     },
@@ -4364,16 +4335,16 @@
      "titleEn": "FOMC rate decision",
      "est": "基准利率维持 4.25%",
      "estEn": "hold at 4.25%",
-     "prob": "加息 82.5% · 不变 16.5% · 降息 1.1%（Polymarket 市场定价 · 2027-01-28 决议）",
-     "probEn": "hike 82.5% · hold 16.5% · cut 1.1% (Polymarket market pricing · 2027-01-28 meeting)",
+     "prob": "加息 82.6% · 不变 15.5% · 降息 1.0%（Polymarket 市场定价 · 2027-01-28 决议）",
+     "probEn": "hike 82.6% · hold 15.5% · cut 1.0% (Polymarket market pricing · 2027-01-28 meeting)",
      "reasons": [
-      "Polymarket 市场定价 · 2027-01-28 决议：加息 82.5% / 不变 16.5% / 降息 1.1%",
+      "Polymarket 市场定价 · 2027-01-28 决议：加息 82.6% / 不变 15.5% / 降息 1.0%",
       "核心 PCE 近 3 月回升 +0.26pp 至 3.26%，通胀约束支持紧缩",
       "但就业走弱（11 月 -0.6 万，11 月初值 -0.6 万）与 2026-Q3 GDP 4.3% 使紧缩代价高",
       "选举政治使紧缩的政治成本偏高 → AI 较市场更倾向按兵不动"
      ],
      "reasonsEn": [
-      "Polymarket market pricing · 2027-01-28 meeting: hike 82.5% / hold 16.5% / cut 1.1%",
+      "Polymarket market pricing · 2027-01-28 meeting: hike 82.6% / hold 15.5% / cut 1.0%",
       "Core PCE up +0.26pp over 3m to 3.26%: inflation constraint favors tightening",
       "But weak jobs (November -6k; November initial -6k) and 2026-Q3 GDP 4.3% make tightening costly",
       "Election politics raise the political cost of tightening → AI leans hold vs the market"
@@ -4400,24 +4371,24 @@
    ],
    "liquidity": {
     "asOf": "2026-12-18",
-    "score": 84.1,
-    "z": 0.75,
+    "score": 82.7,
+    "z": 0.63,
     "level": "偏高",
     "categories": {
      "funding": {
-      "pct": 92.8,
-      "level": "高",
+      "pct": 89.9,
+      "level": "偏高",
       "trig": 0,
       "total": 3
      },
      "liquidity": {
-      "pct": 39.9,
+      "pct": 38.5,
       "level": "低",
       "trig": 1,
       "total": 4
      },
      "vulnerability": {
-      "pct": 68.8,
+      "pct": 68.3,
       "level": "关注",
       "trig": 1,
       "total": 3
@@ -4744,7 +4715,7 @@
       0.937,
       0.54,
       0.621,
-      0.75
+      0.634
      ],
      "funding": [
       0.481,
@@ -4902,7 +4873,7 @@
       1.747,
       0.763,
       1.016,
-      1.314
+      1.03
      ],
      "liquidity": [
       -0.059,
@@ -5060,7 +5031,7 @@
       -0.086,
       0.079,
       0.05,
-      0.05
+      0.046
      ],
      "vulnerability": [
       0.605,
@@ -5218,7 +5189,7 @@
       1.073,
       0.829,
       0.789,
-      0.826
+      0.824
      ],
      "macro": [
       -1.748,
@@ -5389,10 +5360,6 @@
     ],
     "driver.Central-bank gold buying": [
      [
-      "2026-11-19",
-      16.0
-     ],
-     [
       "2026-11-20",
       16.0
      ],
@@ -5507,13 +5474,13 @@
      [
       "2026-12-18",
       16.0
+     ],
+     [
+      "2026-12-19",
+      16.0
      ]
     ],
     "driver.Cross-asset capital flows": [
-     [
-      "2026-11-18",
-      -55.0
-     ],
      [
       "2026-11-19",
       -40.0
@@ -5629,13 +5596,13 @@
      [
       "2026-12-18",
       -20.0
+     ],
+     [
+      "2026-12-19",
+      -20.0
      ]
     ],
     "driver.ETF holdings (SPDR)": [
-     [
-      "2026-11-19",
-      2.0
-     ],
      [
       "2026-11-20",
       -4.0
@@ -5751,13 +5718,13 @@
      [
       "2026-12-18",
       -4.0
+     ],
+     [
+      "2026-12-19",
+      -4.0
      ]
     ],
     "driver.Inflation direction": [
-     [
-      "2026-11-19",
-      -16.0
-     ],
      [
       "2026-11-20",
       -16.0
@@ -5873,13 +5840,13 @@
      [
       "2026-12-18",
       -21.0
+     ],
+     [
+      "2026-12-19",
+      -21.0
      ]
     ],
     "driver.Oil→CPI transmission": [
-     [
-      "2026-11-19",
-      51.0
-     ],
      [
       "2026-11-20",
       56.0
@@ -5995,13 +5962,13 @@
      [
       "2026-12-18",
       41.0
+     ],
+     [
+      "2026-12-19",
+      39.0
      ]
     ],
     "driver.Policy pricing": [
-     [
-      "2026-11-19",
-      -43.0
-     ],
      [
       "2026-11-20",
       -42.0
@@ -6117,13 +6084,13 @@
      [
       "2026-12-18",
       -39.0
+     ],
+     [
+      "2026-12-19",
+      -39.0
      ]
     ],
     "driver.Risk sentiment (VIX)": [
-     [
-      "2026-11-19",
-      17.0
-     ],
      [
       "2026-11-20",
       22.0
@@ -6239,13 +6206,13 @@
      [
       "2026-12-18",
       -45.0
+     ],
+     [
+      "2026-12-19",
+      -47.0
      ]
     ],
     "driver.Treasury yield trend": [
-     [
-      "2026-11-19",
-      -8.0
-     ],
      [
       "2026-11-20",
       -5.0
@@ -6361,13 +6328,13 @@
      [
       "2026-12-18",
       19.0
+     ],
+     [
+      "2026-12-19",
+      19.0
      ]
     ],
     "driver.US Dollar Index (DXY)": [
-     [
-      "2026-11-19",
-      -54.0
-     ],
      [
       "2026-11-20",
       -53.0
@@ -6483,13 +6450,13 @@
      [
       "2026-12-18",
       -31.0
+     ],
+     [
+      "2026-12-19",
+      -53.0
      ]
     ],
     "driver.US debt burden": [
-     [
-      "2026-11-19",
-      13.0
-     ],
      [
       "2026-11-20",
       13.0
@@ -6605,13 +6572,13 @@
      [
       "2026-12-18",
       13.0
+     ],
+     [
+      "2026-12-19",
+      13.0
      ]
     ],
     "polymarket.cut25": [
-     [
-      "2026-11-19",
-      0.0035
-     ],
      [
       "2026-11-20",
       0.0025
@@ -6727,13 +6694,13 @@
      [
       "2026-12-18",
       0.0045
+     ],
+     [
+      "2026-12-19",
+      0.0035
      ]
     ],
     "polymarket.cut50": [
-     [
-      "2026-11-19",
-      0.0015
-     ],
      [
       "2026-11-20",
       0.0015
@@ -6849,13 +6816,13 @@
      [
       "2026-12-18",
       0.0065
+     ],
+     [
+      "2026-12-19",
+      0.0065
      ]
     ],
     "spdr.chgPct": [
-     [
-      "2026-11-19",
-      0.25
-     ],
      [
       "2026-11-20",
       -0.43
@@ -6971,13 +6938,13 @@
      [
       "2026-12-18",
       -0.37
+     ],
+     [
+      "2026-12-19",
+      -0.37
      ]
     ],
     "spdr.tonnes": [
-     [
-      "2026-11-19",
-      1048.7
-     ],
      [
       "2026-11-20",
       1044.1
@@ -7093,6 +7060,10 @@
      [
       "2026-12-18",
       1025.0
+     ],
+     [
+      "2026-12-19",
+      1025.0
      ]
     ],
     "test.iso": [
@@ -7102,10 +7073,6 @@
      ]
     ],
     "vix.close": [
-     [
-      "2026-11-19",
-      22.2
-     ],
      [
       "2026-11-20",
       30.9
@@ -7221,6 +7188,10 @@
      [
       "2026-12-18",
       20.8
+     ],
+     [
+      "2026-12-19",
+      17.4
      ]
     ]
    }
@@ -7273,17 +7244,17 @@
    },
    "market_pricing": {
     "source": "Polymarket（Gamma API，经本机代理）",
-    "asOf": "2026-12-18 22:42",
+    "asOf": "2026-12-19 06:30",
     "url": "https://polymarket.com/zh/event/fed-decision-in-january-20260729233815502",
     "slug": "fed-decision-in-january-20260729233815502",
     "meeting": "Fed Decision in January?",
     "meetingDate": "2027-01-28",
     "closed": false,
     "cut50": 0.0065,
-    "cut25": 0.0045,
-    "hold": 0.165,
+    "cut25": 0.0035,
+    "hold": 0.155,
     "hike25": 0.815,
-    "hike50": 0.0105
+    "hike50": 0.0115
    }
   }
  }
