@@ -1,7 +1,7 @@
 {
  "schema": "xaudaily.readings/v1",
- "generated_at": "2026-12-25 06:32 JST",
- "data_asof": "2026-12-25 06:30",
+ "generated_at": "2026-12-25 22:42 JST",
+ "data_asof": "2026-12-25 22:40",
  "units": {
   "gold": "USD/oz（COMEX GC 连续；live 为其后的实时 tick）",
   "au": "CNY/g（上期所/SGE Au99.99 连续）",
@@ -892,10 +892,10 @@
   "au": {
    "label": "沪金 Au99.99 连续",
    "unit": "元/克",
-   "source": "新浪财经·沪金 Au99.99 连续（含实时）",
+   "source": "新浪财经·沪金 Au99.99 连续",
    "asOf": "2026-12-25",
-   "last": 784.62,
-   "chg1d": 0.53,
+   "last": 781.72,
+   "chg1d": -0.85,
    "spark": [
     830.56,
     834.66,
@@ -926,17 +926,16 @@
     778.32,
     778.56,
     788.42,
-    784.62
+    781.72
    ],
    "live": {
-    "last": 784.62,
-    "chg": 4.12,
-    "chg_pct": 0.53,
+    "last": 781.8,
+    "chg": -2.16,
+    "chg_pct": -0.28,
     "date": "2026-12-25",
-    "time": "02:30:00",
+    "time": "21:40:05",
     "source": "Sina Finance · SGE Au99.99 live tick"
    },
-   "session": "夜盘收盘",
    "stale": false
   },
   "cpi": {
@@ -1301,59 +1300,17 @@
     106.06,
     106.44,
     106.18,
-    106.1,
-    106.136,
-    106.332,
-    106.118
+    106.13,
+    106.33,
+    106.11,
+    106.15
    ]
   },
   "gdp": {
-   "source": "美国经济分析局 BEA·NIPA 表1.1.1（经 DBnomics 镜像）",
-   "asOf": "2026-Q3",
-   "quarters": [
-    {
-     "q": "2025-Q3",
-     "val": 3.9
-    },
-    {
-     "q": "2025-Q4",
-     "val": 0.2
-    },
-    {
-     "q": "2026-Q1",
-     "val": 2.5
-    },
-    {
-     "q": "2026-Q2",
-     "val": 2.2
-    },
-    {
-     "q": "2026-Q3",
-     "val": 4.3
-    }
-   ],
-   "real": [
-    {
-     "q": "2025-Q3",
-     "val": 3.9
-    },
-    {
-     "q": "2025-Q4",
-     "val": 0.2
-    },
-    {
-     "q": "2026-Q1",
-     "val": 2.5
-    },
-    {
-     "q": "2026-Q2",
-     "val": 2.2
-    },
-    {
-     "q": "2026-Q3",
-     "val": 4.3
-    }
-   ]
+   "source": "（无官方源）",
+   "asOf": null,
+   "quarters": [],
+   "real": null
   },
   "treasury": {
    "source": "Yahoo Finance ^TNX/^TYX（日线，经本机代理）",
@@ -2206,11 +2163,11 @@
      90.61,
      93.9,
      90.65,
-     88.22
+     90.8
     ],
-    "last": 88.22,
-    "chg30": -4.9,
-    "chg90": 17.2
+    "last": 90.8,
+    "chg30": -2.1,
+    "chg90": 20.6
    },
    "wti": {
     "dates": [
@@ -2478,7 +2435,7 @@
     "chg90": 12.5
    },
    "stale": false,
-   "spread": 7.29
+   "spread": 9.87
   },
   "extra": {
    "vix": {
@@ -2525,17 +2482,17 @@
    },
    "polymarket": {
     "source": "Polymarket（Gamma API，经本机代理）",
-    "asOf": "2026-12-25 06:31",
+    "asOf": "2026-12-25 22:42",
     "url": "https://polymarket.com/zh/event/fed-decision-in-january-20260729233815502",
     "slug": "fed-decision-in-january-20260729233815502",
     "meeting": "Fed Decision in January?",
     "meetingDate": "2027-01-28",
     "closed": false,
-    "cut50": 0.0045,
+    "cut50": 0.0065,
     "cut25": 0.0035,
-    "hold": 0.115,
-    "hike25": 0.875,
-    "hike50": 0.0095
+    "hold": 0.105,
+    "hike25": 0.885,
+    "hike50": 0.0085
    },
    "adp": {
     "source": "Investing.com（ADP 官方报告，经本机代理）",
@@ -2607,7 +2564,6 @@
     "source": "Yahoo Finance ^VIX（经本机代理）",
     "asOf": "2026-12-24",
     "dates": [
-     "2026-06-24",
      "2026-06-25",
      "2026-06-26",
      "2026-06-29",
@@ -2740,7 +2696,6 @@
      "2026-12-24"
     ],
     "vals": [
-     18.6,
      18.9,
      18.4,
      17.6,
@@ -3311,32 +3266,32 @@
      },
      "silver.px": {
       "asOf": "2026-12-24",
-      "value": 42.75299835205078,
+      "value": 42.42399978637695,
       "from": "2006-12-26",
       "n": 5031,
-      "pctile": 93.6,
+      "pctile": 93.5,
       "mean": 23.986,
       "min": 8.789999961853027,
       "max": 115.08000183105469,
-      "gapFromHigh": -72.327,
-      "ddFromHighPct": -62.85,
-      "ret1yPct": -39.8,
-      "ret3yPct": 76.0,
-      "ret5yPct": 86.4,
-      "ret10yPct": 172.2
+      "gapFromHigh": -72.656,
+      "ddFromHighPct": -63.14,
+      "ret1yPct": -40.3,
+      "ret3yPct": 74.7,
+      "ret5yPct": 85.0,
+      "ret10yPct": 170.1
      },
      "dxy.px": {
       "asOf": "2026-12-24",
-      "value": 106.06400299072266,
+      "value": 106.05999755859375,
       "from": "2006-12-26",
       "n": 5033,
       "pctile": 96.0,
       "mean": 91.096,
       "min": 71.33000183105469,
       "max": 114.11000061035156,
-      "gapFromHigh": -8.046,
+      "gapFromHigh": -8.05,
       "ddFromHighPct": -7.05,
-      "ret1yPct": 8.3,
+      "ret1yPct": 8.2,
       "ret3yPct": 4.3,
       "ret5yPct": 10.5,
       "ret10yPct": 3.0
@@ -3353,11 +3308,11 @@
       "gapFromHigh": -0.29
      },
      "rate.breakeven10": {
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "value": 2.17,
       "from": "2003-01-02",
-      "n": 5998,
-      "pctile": 44.5,
+      "n": 5999,
+      "pctile": 44.6,
       "mean": 2.11,
       "min": 0.04,
       "max": 3.02,
@@ -3367,8 +3322,8 @@
     "ratio": {
      "goldSilver": {
       "asOf": "2026-12-24",
-      "value": 85.3,
-      "pctile": 83.5,
+      "value": 86.0,
+      "pctile": 85.8,
       "min": 32.0,
       "max": 125.9,
       "mean": 71.2,
@@ -4189,11 +4144,11 @@
     {
      "name": "政策定价",
      "nameEn": "Policy pricing",
-     "score": -46,
+     "score": -47,
      "dir": "利空",
      "dirEn": "bearish",
-     "reason": "Polymarket 加息概率 88.4%：紧缩定价利空",
-     "reasonEn": "Polymarket hike odds 88.4%: hawkish pricing is bearish",
+     "reason": "Polymarket 加息概率 89.3%：紧缩定价利空",
+     "reasonEn": "Polymarket hike odds 89.3%: hawkish pricing is bearish",
      "win": "1 月FOMC",
      "winEn": "January FOMC"
     },
@@ -4214,8 +4169,8 @@
      "score": -36,
      "dir": "利空",
      "dirEn": "bearish",
-     "reason": "DXY 20 日 +2.00% 至 106.118：美元走强利空黄金",
-     "reasonEn": "DXY +2.00% over 20d to 106.118: stronger dollar weighs on gold",
+     "reason": "DXY 20 日 +2.03% 至 106.15：美元走强利空黄金",
+     "reasonEn": "DXY +2.03% over 20d to 106.15: stronger dollar weighs on gold",
      "win": "20日",
      "winEn": "20d"
     },
@@ -4240,17 +4195,6 @@
      "reasonEn": "CPI YoY +0.3pp over 2m to 3.7%: rising = tightening pressure (bearish) (direction-only, capped ±60); the level is still above the 2% target (see the 'Inflation constraint' row)",
      "win": "近2月",
      "winEn": "2mo"
-    },
-    {
-     "name": "油价传导",
-     "nameEn": "Oil→CPI transmission",
-     "score": 18,
-     "dir": "利多",
-     "dirEn": "bullish",
-     "reason": "布伦特 30 日 -4.9%（90 日 +17.2%）至 $88.22：短期方向主导——油价→CPI→利率压力",
-     "reasonEn": "Brent -4.9% over 30d (+17.2% over 90d) to $88.22: the 30d direction dominates — oil→CPI→rates pressure",
-     "win": "30日",
-     "winEn": "30d"
     },
     {
      "name": "央行购金",
@@ -4286,6 +4230,17 @@
      "winEn": "20d"
     },
     {
+     "name": "油价传导",
+     "nameEn": "Oil→CPI transmission",
+     "score": 8,
+     "dir": "中性",
+     "dirEn": "neutral",
+     "reason": "布伦特 30 日 -2.1%（90 日 +20.6%）至 $90.8：短期方向主导——油价→CPI→利率压力",
+     "reasonEn": "Brent -2.1% over 30d (+20.6% over 90d) to $90.8: the 30d direction dominates — oil→CPI→rates pressure",
+     "win": "30日",
+     "winEn": "30d"
+    },
+    {
      "name": "ETF 持仓",
      "nameEn": "ETF holdings (SPDR)",
      "score": -1,
@@ -4300,25 +4255,6 @@
    "expired_hardcoded": [],
    "events": [
     {
-     "date": "2026-12-31（推算）",
-     "dateEn": "2026-12-31 (projected)",
-     "title": "2026-Q3 GDP 终值 · 11 月 PCE",
-     "titleEn": "2026-Q3 GDP final · November PCE",
-     "est": "2026-Q3 终值 4.3% 附近（±0.2pp）",
-     "estEn": "2026-Q3 final ≈4.3% (±0.2pp)",
-     "prob": "上修 30% · 维持 50% · 下修 20%",
-     "probEn": "upward 30% · unchanged 50% · downward 20%",
-     "reasons": [
-      "初值口径下实际活动走弱信号（密歇根 56.4、ADP 偏弱）偏向微幅下修",
-      "核心 PCE 若继续回升（3.41%→?），12 月决议方向由它决定"
-     ],
-     "reasonsEn": [
-      "Weak real-activity signals vs initial print (U-Mich 56.4, soft ADP) tilt slightly downward",
-      "If core PCE keeps rising (3.41%→?), it decides the December meeting"
-     ],
-     "kind": "gdp"
-    },
-    {
      "date": "2027-01-08（预计）",
      "dateEn": "2027-01-08 (est.)",
      "title": "12 月非农发布",
@@ -4330,14 +4266,12 @@
      "reasons": [
       "ADP 私营 +7.6 万（官方-私营口径差约 +1 万政府就业）",
       "挑战者裁员 +7.5 万：企业收缩信号",
-      "修正监测：11 月初值 -0.6 → 现值 -0.6（初值噪声大，区间放宽至 ±5 万）",
-      "2026-Q3 GDP 4.3%：企业用工谨慎"
+      "修正监测：11 月初值 -0.6 → 现值 -0.6（初值噪声大，区间放宽至 ±5 万）"
      ],
      "reasonsEn": [
       "ADP private +76k (official−private gap ≈ +10k, government jobs)",
       "Challenger layoffs +75k: corporate downsizing signal",
-      "Revision tracker: November initial -6k → now -6k (noisy initial prints; range widened to ±50k)",
-      "2026-Q3 GDP 4.3%: cautious hiring"
+      "Revision tracker: November initial -6k → now -6k (noisy initial prints; range widened to ±50k)"
      ],
      "kind": "nfp"
     },
@@ -4346,18 +4280,18 @@
      "dateEn": "2027-01-13 (est.)",
      "title": "12 月 CPI 发布",
      "titleEn": "December CPI release",
-     "est": "4.32%（区间 4.1–4.5%）",
-     "estEn": "4.32% (range 4.1–4.5%)",
-     "prob": "≤4.1%：11% · 4.1–4.5%：73% · ≥4.5%：16%",
-     "probEn": "≤4.1%: 11% · 4.1–4.5%: 73% · ≥4.5%: 16%",
+     "est": "4.53%（区间 4.3–4.7%）",
+     "estEn": "4.53% (range 4.3–4.7%)",
+     "prob": "≤4.3%：10% · 4.3–4.7%：73% · ≥4.7%：17%",
+     "probEn": "≤4.3%: 10% · 4.3–4.7%: 73% · ≥4.7%: 17%",
      "reasons": [
-      "布伦特近 30 日 -4.9% / 90 日 +17.2%：能源分项（权重≈6.5%）贡献约 +0.54pp",
+      "布伦特近 30 日 -2.1% / 90 日 +20.6%：能源分项（权重≈6.5%）贡献约 +0.75pp",
       "近两月 CPI 动能 +0.15pp/月（3.4→3.7→3.7），回落延续但减速，衰减系数 0.6",
       "核心 PCE 3.41% 仍高于 2%：租金/服务粘性支撑核心分项",
       "ADP 仅 +7.6 万、密歇根信心 56.4：需求走弱压制服务通胀"
      ],
      "reasonsEn": [
-      "Brent -4.9% (30d) / +17.2% (90d): energy component (weight ≈6.5%) contributes ≈+0.54pp",
+      "Brent -2.1% (30d) / +20.6% (90d): energy component (weight ≈6.5%) contributes ≈+0.75pp",
       "CPI momentum +0.15pp/m over 2m (3.4→3.7→3.7): disinflation continues but decelerates (decay 0.6)",
       "Core PCE 3.41% still above 2%: rent/services stickiness supports the core",
       "ADP just +76k and U-Mich confidence 56.4: weak demand caps services inflation"
@@ -4371,18 +4305,18 @@
      "titleEn": "FOMC rate decision",
      "est": "基准利率维持 4.25%",
      "estEn": "hold at 4.25%",
-     "prob": "加息 88.4% · 不变 11.5% · 降息 0.8%（Polymarket 市场定价 · 2027-01-28 决议）",
-     "probEn": "hike 88.4% · hold 11.5% · cut 0.8% (Polymarket market pricing · 2027-01-28 meeting)",
+     "prob": "加息 89.3% · 不变 10.5% · 降息 1.0%（Polymarket 市场定价 · 2027-01-28 决议）",
+     "probEn": "hike 89.3% · hold 10.5% · cut 1.0% (Polymarket market pricing · 2027-01-28 meeting)",
      "reasons": [
-      "Polymarket 市场定价 · 2027-01-28 决议：加息 88.4% / 不变 11.5% / 降息 0.8%",
+      "Polymarket 市场定价 · 2027-01-28 决议：加息 89.3% / 不变 10.5% / 降息 1.0%",
       "核心 PCE 近 3 月回升 +0.35pp 至 3.41%，通胀约束支持紧缩",
-      "但就业走弱（11 月 -0.6 万，11 月初值 -0.6 万）与 2026-Q3 GDP 4.3% 使紧缩代价高",
+      "但就业走弱（11 月 -0.6 万，11 月初值 -0.6 万）与 — GDP —% 使紧缩代价高",
       "选举政治使紧缩的政治成本偏高 → AI 较市场更倾向按兵不动"
      ],
      "reasonsEn": [
-      "Polymarket market pricing · 2027-01-28 meeting: hike 88.4% / hold 11.5% / cut 0.8%",
+      "Polymarket market pricing · 2027-01-28 meeting: hike 89.3% / hold 10.5% / cut 1.0%",
       "Core PCE up +0.35pp over 3m to 3.41%: inflation constraint favors tightening",
-      "But weak jobs (November -6k; November initial -6k) and 2026-Q3 GDP 4.3% make tightening costly",
+      "But weak jobs (November -6k; November initial -6k) and — GDP —% make tightening costly",
       "Election politics raise the political cost of tightening → AI leans hold vs the market"
      ],
      "kind": "fomc"
@@ -4407,8 +4341,8 @@
    ],
    "liquidity": {
     "asOf": "2026-12-25",
-    "score": 56.5,
-    "z": 0.28,
+    "score": 55.5,
+    "z": 0.26,
     "level": "低",
     "categories": {
      "funding": {
@@ -4424,7 +4358,7 @@
       "total": 4
      },
      "vulnerability": {
-      "pct": 40.7,
+      "pct": 37.3,
       "level": "低",
       "trig": 0,
       "total": 3
@@ -4751,7 +4685,7 @@
       0.539,
       0.621,
       0.557,
-      0.28
+      0.263
      ],
      "funding": [
       -0.526,
@@ -5225,7 +5159,7 @@
       0.829,
       0.789,
       0.778,
-      0.375
+      0.305
      ],
      "macro": [
       -1.734,
@@ -6001,7 +5935,7 @@
      ],
      [
       "2026-12-25",
-      18.0
+      8.0
      ]
     ],
     "driver.Policy pricing": [
@@ -6123,7 +6057,7 @@
      ],
      [
       "2026-12-25",
-      -46.0
+      -47.0
      ]
     ],
     "driver.Risk sentiment (VIX)": [
@@ -6855,7 +6789,7 @@
      ],
      [
       "2026-12-25",
-      0.0045
+      0.0065
      ]
     ],
     "spdr.chgPct": [
@@ -7280,17 +7214,17 @@
    },
    "market_pricing": {
     "source": "Polymarket（Gamma API，经本机代理）",
-    "asOf": "2026-12-25 06:31",
+    "asOf": "2026-12-25 22:42",
     "url": "https://polymarket.com/zh/event/fed-decision-in-january-20260729233815502",
     "slug": "fed-decision-in-january-20260729233815502",
     "meeting": "Fed Decision in January?",
     "meetingDate": "2027-01-28",
     "closed": false,
-    "cut50": 0.0045,
+    "cut50": 0.0065,
     "cut25": 0.0035,
-    "hold": 0.115,
-    "hike25": 0.875,
-    "hike50": 0.0095
+    "hold": 0.105,
+    "hike25": 0.885,
+    "hike50": 0.0085
    }
   }
  }
