@@ -1,7 +1,7 @@
 {
  "schema": "xaudaily.readings/v1",
- "generated_at": "2026-12-26 06:32 JST",
- "data_asof": "2026-12-26 06:30",
+ "generated_at": "2026-12-26 22:43 JST",
+ "data_asof": "2026-12-26 22:43",
  "units": {
   "gold": "USD/oz（COMEX GC 连续；live 为其后的实时 tick）",
   "au": "CNY/g（上期所/SGE Au99.99 连续）",
@@ -36,7 +36,7 @@
    "label": "COMEX GC 连续",
    "unit": "美元/盎司",
    "source": "AKShare·新浪全球期货外盘（复用 GodInformation 采集链路）",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-25",
    "rows": [
     {
      "d": "2026-07-10",
@@ -2525,13 +2525,13 @@
    },
    "polymarket": {
     "source": "Polymarket（Gamma API，经本机代理）",
-    "asOf": "2026-12-26 06:31",
+    "asOf": "2026-12-26 22:41",
     "url": "https://polymarket.com/zh/event/fed-decision-in-january-20260729233815502",
     "slug": "fed-decision-in-january-20260729233815502",
     "meeting": "Fed Decision in January?",
     "meetingDate": "2027-01-28",
     "closed": false,
-    "cut50": 0.0065,
+    "cut50": 0.0055,
     "cut25": 0.0035,
     "hold": 0.105,
     "hike25": 0.885,
@@ -4369,16 +4369,16 @@
      "titleEn": "FOMC rate decision",
      "est": "基准利率维持 4.25%",
      "estEn": "hold at 4.25%",
-     "prob": "加息 89.3% · 不变 10.5% · 降息 1.0%（Polymarket 市场定价 · 2027-01-28 决议）",
-     "probEn": "hike 89.3% · hold 10.5% · cut 1.0% (Polymarket market pricing · 2027-01-28 meeting)",
+     "prob": "加息 89.3% · 不变 10.5% · 降息 0.9%（Polymarket 市场定价 · 2027-01-28 决议）",
+     "probEn": "hike 89.3% · hold 10.5% · cut 0.9% (Polymarket market pricing · 2027-01-28 meeting)",
      "reasons": [
-      "Polymarket 市场定价 · 2027-01-28 决议：加息 89.3% / 不变 10.5% / 降息 1.0%",
+      "Polymarket 市场定价 · 2027-01-28 决议：加息 89.3% / 不变 10.5% / 降息 0.9%",
       "核心 PCE 近 3 月回升 +0.35pp 至 3.41%，通胀约束支持紧缩",
       "但就业走弱（11 月 -0.6 万，11 月初值 -0.6 万）与 2026-Q3 GDP 4.3% 使紧缩代价高",
       "选举政治使紧缩的政治成本偏高 → AI 较市场更倾向按兵不动"
      ],
      "reasonsEn": [
-      "Polymarket market pricing · 2027-01-28 meeting: hike 89.3% / hold 10.5% / cut 1.0%",
+      "Polymarket market pricing · 2027-01-28 meeting: hike 89.3% / hold 10.5% / cut 0.9%",
       "Core PCE up +0.35pp over 3m to 3.41%: inflation constraint favors tightening",
       "But weak jobs (November -6k; November initial -6k) and 2026-Q3 GDP 4.3% make tightening costly",
       "Election politics raise the political cost of tightening → AI leans hold vs the market"
@@ -6853,7 +6853,7 @@
      ],
      [
       "2026-12-26",
-      0.0065
+      0.0055
      ]
     ],
     "spdr.chgPct": [
@@ -7278,13 +7278,13 @@
    },
    "market_pricing": {
     "source": "Polymarket（Gamma API，经本机代理）",
-    "asOf": "2026-12-26 06:31",
+    "asOf": "2026-12-26 22:41",
     "url": "https://polymarket.com/zh/event/fed-decision-in-january-20260729233815502",
     "slug": "fed-decision-in-january-20260729233815502",
     "meeting": "Fed Decision in January?",
     "meetingDate": "2027-01-28",
     "closed": false,
-    "cut50": 0.0065,
+    "cut50": 0.0055,
     "cut25": 0.0035,
     "hold": 0.105,
     "hike25": 0.885,
