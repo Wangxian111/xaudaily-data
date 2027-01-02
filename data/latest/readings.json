@@ -1,7 +1,7 @@
 {
  "schema": "xaudaily.readings/v1",
- "generated_at": "2027-01-02 06:31 JST",
- "data_asof": "2027-01-02 06:30",
+ "generated_at": "2027-01-02 22:41 JST",
+ "data_asof": "2027-01-02 22:40",
  "units": {
   "gold": "USD/oz（COMEX GC 连续；live 为其后的实时 tick）",
   "au": "CNY/g（上期所/SGE Au99.99 连续）",
@@ -1120,9 +1120,8 @@
   },
   "dxy": {
    "source": "GodInformation data/dxy.csv（新浪积累）",
-   "asOf": "2027-01-01",
+   "asOf": "2027-01-02",
    "dates": [
-    "2026-08-31",
     "2026-09-01",
     "2026-09-02",
     "2026-09-03",
@@ -1211,10 +1210,10 @@
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "vals": [
-    99.42,
     99.66,
     99.56,
     99.0,
@@ -1303,7 +1302,8 @@
     106.8,
     106.98,
     107.48,
-    107.38
+    107.38,
+    107.439
    ]
   },
   "gdp": {
@@ -2524,7 +2524,7 @@
    },
    "polymarket": {
     "source": "Polymarket（Gamma API，经本机代理）",
-    "asOf": "2027-01-02 06:31",
+    "asOf": "2027-01-02 22:41",
     "url": "https://polymarket.com/zh/event/fed-decision-in-january-20260729233815502",
     "slug": "fed-decision-in-january-20260729233815502",
     "meeting": "Fed Decision in January?",
@@ -2534,7 +2534,7 @@
     "cut25": 0.0025,
     "hold": 0.075,
     "hike25": 0.915,
-    "hike50": 0.0085
+    "hike50": 0.0125
    },
    "adp": {
     "source": "TradingEconomics（ADP 就业变动）",
@@ -4156,26 +4156,26 @@
    },
    "drivers": [
     {
+     "name": "美元指数",
+     "nameEn": "US Dollar Index (DXY)",
+     "score": -56,
+     "dir": "利空",
+     "dirEn": "bearish",
+     "reason": "DXY 20 日 +2.67% 至 107.439：美元走强利空黄金",
+     "reasonEn": "DXY +2.67% over 20d to 107.439: stronger dollar weighs on gold",
+     "win": "20日",
+     "winEn": "20d"
+    },
+    {
      "name": "政策定价",
      "nameEn": "Policy pricing",
      "score": -51,
      "dir": "利空",
      "dirEn": "bearish",
-     "reason": "Polymarket 加息概率 92.3%：紧缩定价利空",
-     "reasonEn": "Polymarket hike odds 92.3%: hawkish pricing is bearish",
+     "reason": "Polymarket 加息概率 92.8%：紧缩定价利空",
+     "reasonEn": "Polymarket hike odds 92.8%: hawkish pricing is bearish",
      "win": "1 月FOMC",
      "winEn": "January FOMC"
-    },
-    {
-     "name": "美元指数",
-     "nameEn": "US Dollar Index (DXY)",
-     "score": -46,
-     "dir": "利空",
-     "dirEn": "bearish",
-     "reason": "DXY 20 日 +2.32% 至 107.38：美元走强利空黄金",
-     "reasonEn": "DXY +2.32% over 20d to 107.38: stronger dollar weighs on gold",
-     "win": "20日",
-     "winEn": "20d"
     },
     {
      "name": "通胀方向",
@@ -4310,16 +4310,16 @@
      "titleEn": "FOMC rate decision",
      "est": "基准利率维持 4.25%",
      "estEn": "hold at 4.25%",
-     "prob": "加息 92.3% · 不变 7.5% · 降息 0.6%（Polymarket 市场定价 · 2027-01-28 决议）",
-     "probEn": "hike 92.3% · hold 7.5% · cut 0.6% (Polymarket market pricing · 2027-01-28 meeting)",
+     "prob": "加息 92.8% · 不变 7.5% · 降息 0.6%（Polymarket 市场定价 · 2027-01-28 决议）",
+     "probEn": "hike 92.8% · hold 7.5% · cut 0.6% (Polymarket market pricing · 2027-01-28 meeting)",
      "reasons": [
-      "Polymarket 市场定价 · 2027-01-28 决议：加息 92.3% / 不变 7.5% / 降息 0.6%",
+      "Polymarket 市场定价 · 2027-01-28 决议：加息 92.8% / 不变 7.5% / 降息 0.6%",
       "核心 PCE 近 3 月回升 +0.35pp 至 3.41%，通胀约束支持紧缩",
       "但就业走弱（11 月 -0.6 万，11 月初值 -0.6 万）与 2026-Q3 GDP 4.3% 使紧缩代价高",
       "选举政治使紧缩的政治成本偏高 → AI 较市场更倾向按兵不动"
      ],
      "reasonsEn": [
-      "Polymarket market pricing · 2027-01-28 meeting: hike 92.3% / hold 7.5% / cut 0.6%",
+      "Polymarket market pricing · 2027-01-28 meeting: hike 92.8% / hold 7.5% / cut 0.6%",
       "Core PCE up +0.35pp over 3m to 3.41%: inflation constraint favors tightening",
       "But weak jobs (November -6k; November initial -6k) and 2026-Q3 GDP 4.3% make tightening costly",
       "Election politics raise the political cost of tightening → AI leans hold vs the market"
@@ -6447,7 +6447,7 @@
      ],
      [
       "2027-01-02",
-      -46.0
+      -56.0
      ]
     ],
     "driver.US debt burden": [
@@ -7238,7 +7238,7 @@
    },
    "market_pricing": {
     "source": "Polymarket（Gamma API，经本机代理）",
-    "asOf": "2027-01-02 06:31",
+    "asOf": "2027-01-02 22:41",
     "url": "https://polymarket.com/zh/event/fed-decision-in-january-20260729233815502",
     "slug": "fed-decision-in-january-20260729233815502",
     "meeting": "Fed Decision in January?",
@@ -7248,7 +7248,7 @@
     "cut25": 0.0025,
     "hold": 0.075,
     "hike25": 0.915,
-    "hike50": 0.0085
+    "hike50": 0.0125
    }
   }
  }
